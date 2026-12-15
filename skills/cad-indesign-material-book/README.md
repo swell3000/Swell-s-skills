@@ -4,7 +4,7 @@
 
 ## 安装到 Codex
 
-已安装支持 `gh skill` 的 GitHub CLI 时，可以运行下面的命令。私有仓库需要先用有访问权限的账号登录 GitHub CLI。
+已安装支持 `gh skill` 的 GitHub CLI 时，可以运行下面的命令。
 
 ```powershell
 gh skill install swell3000/Swell-s-skills cad-indesign-material-book --agent codex --scope user
