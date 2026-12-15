@@ -1,0 +1,4 @@
+interface:
+  display_name: "装饰材料技术规格书"
+  short_description: "根据 CAD 材料表制作 InDesign 技规书，并检索资料原页"
+  default_prompt: "使用 $cad-indesign-material-book 根据项目材料清单和 InDesign 模板编写或更新装饰材料技术规格书。"
